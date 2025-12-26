@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>2048</h1>
+            <div class="score-container">
+                <div class="score-box">
+                    <span class="score-label">分数</span>
+                    <span class="score-value" id="score">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="score-label">最高分</span>
+                    <span class="score-value" id="best-score">0</span>
+                </div>
+            </div>
+        </div>
+        <div class="controls">
+            <select class="grid-size-select" id="grid-size">
+                <option value="4">4 x 4</option>
+                <option value="5">5 x 5</option>
+                <option value="6">6 x 6</option>
+                <option value="7">7 x 7</option>
+                <option value="8">8 x 8</option>
+            </select>
+            <button class="new-game-btn" id="new-game">新游戏</button>
+            <button class="ai-btn" id="ai-play">AI自动</button>
+        </div>
+        <div class="game-container">
+            <div class="grid-container" id="grid-container"></div>
+            <div class="tile-container" id="tile-container"></div>
+        </div>
+        <div class="game-message" id="game-message"></div>
+        <div class="instructions">
+            <p>使用 <strong>方向键</strong> 或 <strong>滑动</strong> 来移动方块</p>
+            <p>合并相同的数字，获得 <strong>2048</strong>！</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
